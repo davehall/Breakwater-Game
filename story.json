@@ -1,0 +1,2817 @@
+{
+ "meta": {
+  "title": "Breakwater",
+  "city": "Port Varenna",
+  "totalSeasonDays": 14,
+  "isPrototype": false
+ },
+ "days": [
+  {
+   "dayNumber": 1,
+   "title": "Quarterly Figures",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "The intake log is missing a page, and July has been rewritten in green ink. Nobody asked you to notice.",
+   "beats": [
+    {
+     "id": "d1_b1",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 07:50",
+     "text": [
+      "The Ledger smells of carbon paper and cold radiators. Your desk faces a pillar, which suits a junior who mostly types other people’s numbers.",
+      "Corrado Fenn drops a folder on it: the quarterly intake audit. ‘Copy the figures, check the totals, back by four.’"
+     ],
+     "addPerson": {
+      "id": "p_fenn",
+      "name": "Corrado Fenn",
+      "role": "Editor, The Municipal Ledger",
+      "day": 1,
+      "description": "Your editor. Brisk, tired, fond of the paper’s VCPW advertising money. Assigned you the intake audit."
+     },
+     "nextBeat": "d1_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b2",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 09:40",
+     "text": [
+      "The Coastal Intake Station hums like a held breath, all pale concrete and brass gauges sweating in the damp.",
+      "A clerk sets the station log on a steel table and leaves you alone with it. You did this audit last quarter. Your carbon copy is still in your bag."
+     ],
+     "nextBeat": "d1_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b3",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 10:15",
+     "text": [
+      "July’s Valve 7 entries are neat and unremarkable, in bright green ink.",
+      "Last quarter you typed three days of ‘dosing excursion’ on that valve. You remember, because it was the only interesting phrase all year."
+     ],
+     "choices": [
+      {
+       "label": "Check every line against your carbon",
+       "nextBeat": "d1_b4a",
+       "proofDelta": 2,
+       "attentionDelta": 2,
+       "addClue": {
+        "id": "c_flow_mismatch",
+        "title": "July rewritten",
+        "day": 1,
+        "description": "Valve 7 figures for three July days differ from your own carbon of last quarter’s audit. The originals read ‘dosing excursion’."
+       }
+      },
+      {
+       "label": "Ask the clerk who changed July",
+       "nextBeat": "d1_b4b",
+       "proofDelta": 9,
+       "attentionDelta": 6
+      },
+      {
+       "label": "Copy the figures as given",
+       "nextBeat": "d1_b4c",
+       "proofDelta": 1,
+       "attentionDelta": -3
+      }
+     ]
+    },
+    {
+     "id": "d1_b4a",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 10:40",
+     "text": [
+      "Line by line, it’s there. Three July dates have been scraped thin with a blade and rewritten in fresh ink.",
+      "The new figures are flawless, every reading inside the permitted band. In your experience, water is never flawless. Neither are clerks."
+     ],
+     "nextBeat": "d1_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b4b",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 10:40",
+     "text": [
+      "The clerk’s smile sets like plaster. ‘Engineering keeps the log. I just fetch it.’",
+      "Ten minutes later a man in a VCPW blazer appears in the doorway. He doesn’t introduce himself. He watches you write, and he stays until you have finished."
+     ],
+     "nextBeat": "d1_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b4c",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 10:40",
+     "text": [
+      "You copy the figures in your neat bulletin hand. It is what they pay you for, and not very much.",
+      "Still, the green ink bothers you, bright as a new bruise on old paper. Every other page in the book is written in faded blue."
+     ],
+     "nextBeat": "d1_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b5",
+     "sceneId": "loc_intake",
+     "imageSrc": null,
+     "location": "Coastal Intake Station · 11:30",
+     "text": [
+      "As you close the log, the binding gapes. Pages 40 and 42 lie side by side.",
+      "Page 41 has been razored out at the spine. Carefully, close to the stitching, by someone who had time and a steady hand."
+     ],
+     "addClue": {
+      "id": "c_razored_page",
+      "title": "Page 41",
+      "day": 1,
+      "description": "The intake station log jumps from page 40 to 42. Page 41 was cut out with a blade, close to the spine."
+     },
+     "nextBeat": "d1_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d1_b6",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 17:20",
+     "text": [
+      "You walk home along the East Seawall to clear your head. Fog lies on the water like wet wool, and the gulls have given up.",
+      "Below the intake outfall, a woman in a grey dock coat stands very still, watching the pipe. When you look back, she is gone."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 2,
+   "title": "Valve 7",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "A woman who will not speak gave you a water sample from Valve 7. The bond posters say the water is clean.",
+   "beats": [
+    {
+     "id": "d2_b1",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:05",
+     "text": [
+      "You come back before work, telling yourself it’s for the sea air. The tide is out, and the outfall drips a faint rainbow onto the stones.",
+      "She is there again, in the grey coat, a canvas bag at her feet, as if she never left."
+     ],
+     "nextBeat": "d2_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b2",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:10",
+     "text": [
+      "She sees you and doesn’t move. Up close her hands are chapped raw, her nails stained a yellow-brown that no soap would shift.",
+      "She says nothing at all. She simply waits."
+     ],
+     "choices": [
+      {
+       "label": "Ask what she knows about Valve 7",
+       "nextBeat": "d2_b3b",
+       "proofDelta": 2,
+       "attentionDelta": 1,
+       "requiresEvidence": "c_flow_mismatch"
+      },
+      {
+       "label": "Tell her who you are and why you came",
+       "nextBeat": "d2_b3a",
+       "proofDelta": 0,
+       "attentionDelta": -1
+      },
+      {
+       "label": "Photograph the outfall, and her",
+       "nextBeat": "d2_b3c",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      }
+     ]
+    },
+    {
+     "id": "d2_b3a",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:14",
+     "text": [
+      "You tell her everything, badly: the Ledger, the audit, the scraped entries, the missing page.",
+      "She listens the way engineers listen, head tilted, counting something behind her eyes. When you run out of words, she nods once. Then she opens the bag."
+     ],
+     "nextBeat": "d2_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b3b",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:14",
+     "text": [
+      "At ‘Valve 7’ her eyes sharpen like a lens coming into focus.",
+      "She crouches and chalks on the wet concrete in yellow: V7, an arrow, a box for the outfall. She taps the box twice, hard. Then she rubs it out with her boot and opens the bag."
+     ],
+     "nextBeat": "d2_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b3c",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:14",
+     "text": [
+      "The shutter clicks. She turns her face away, too late or not, and for a moment you think she’ll leave.",
+      "Instead she looks at you for a long time, as if deciding you are a fool, but a fool worth trusting. Then she opens the bag."
+     ],
+     "nextBeat": "d2_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b4",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 06:20",
+     "text": [
+      "She presses a stoppered bottle into your hand. Cloudy water, faintly oily. On the glass, in grease pencil: V7 · 14.IX · 05:00.",
+      "Then she walks away along the wall without a word, collar up, never once looking back at the intake."
+     ],
+     "addClue": {
+      "id": "c_sample_bottle",
+      "title": "The V7 bottle",
+      "day": 2,
+      "description": "Stoppered bottle of cloudy water from the woman at the seawall. Marked in grease pencil: ‘V7 · 14.IX · 05:00’."
+     },
+     "addPerson": {
+      "id": "p_woman",
+      "name": "The woman at the seawall",
+      "role": "Unknown",
+      "day": 2,
+      "description": "Grey dock coat, chapped hands, stained nails. Has never spoken. Watches the intake outfall at dawn."
+     },
+     "nextBeat": "d2_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b5",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 08:10",
+     "text": [
+      "At the Ring Road shelter, the bottle sits in your bag like a stone.",
+      "A VCPW bus sweeps past, its side panel shouting the Harbour Water Bond: CLEAN WATER, SOUND INVESTMENT. Public sale in two weeks. A schoolboy beside you drinks from a fountain."
+     ],
+     "addClue": {
+      "id": "c_bond",
+      "title": "Harbour Water Bond",
+      "day": 2,
+      "description": "Municipal bond to fund VCPW intake works. Public sale opens in two weeks. Advertised on the promise of certified clean water."
+     },
+     "nextBeat": "d2_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d2_b6",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 19:30",
+     "text": [
+      "Bar Centrale is half empty. Sandro the barman knows everyone’s order and nobody’s business.",
+      "You write it all down while the machine hisses: the page, the ink, the bottle, the woman. On paper it looks like nothing. That is what worries you."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 3,
+   "title": "Official Channels",
+   "tag": "VCPW & Civic Interiors",
+   "endNote": "VCPW says its hydrologist resigned and left the city. The July corrections carry the Chief Engineer’s initials.",
+   "beats": [
+    {
+     "id": "d3_b1",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 08:30",
+     "text": [
+      "Fenn reads your notes standing up, coat still on. ‘Missing page. Green ink. A sample.’",
+      "He taps the desk twice, the way he does before deciding a thing is or isn’t news. Outside his glass box, the typewriters keep up their dry rain."
+     ],
+     "choices": [
+      {
+       "label": "Tell him about the bottle and the woman",
+       "nextBeat": "d3_b2a",
+       "proofDelta": 0,
+       "attentionDelta": 3,
+       "setFlags": {
+        "told_fenn": true
+       }
+      },
+      {
+       "label": "Mention only the missing page",
+       "nextBeat": "d3_b2b",
+       "proofDelta": 0,
+       "attentionDelta": -2
+      }
+     ]
+    },
+    {
+     "id": "d3_b2a",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 08:40",
+     "text": [
+      "His eyebrows lift at the bottle, and lift again at the woman. ‘Bring me anything solid. Quietly. No heroics.’",
+      "He is reaching for the telephone as you leave, though he waits, you notice, until the door has shut behind you."
+     ],
+     "nextBeat": "d3_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b2b",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 08:40",
+     "text": [
+      "‘Pages go missing,’ he says. ‘Ask the VCPW press office. Politely. We print their tenders and their advertising, and both pay your wages.’",
+      "He watches you all the way to the door, as if counting what you haven’t said."
+     ],
+     "nextBeat": "d3_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b3",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:00",
+     "text": [
+      "The VCPW lobby is all travertine and echo. A receptionist hands you a typed release before you ask anything.",
+      "Dr Livia Marrone, Senior Hydrologist, has resigned for personal reasons and left Port Varenna. VCPW thanks her for eleven years of service."
+     ],
+     "addClue": {
+      "id": "c_resignation",
+      "title": "The resignation release",
+      "day": 3,
+      "description": "VCPW release: Dr Livia Marrone has ‘resigned for personal reasons and left Port Varenna’. No date, no forwarding address."
+     },
+     "addPerson": {
+      "id": "p_livia",
+      "name": "Dr Livia Marrone",
+      "role": "Senior Hydrologist, VCPW",
+      "day": 3,
+      "description": "Announced as resigned and gone from the city. Responsible for intake water quality."
+     },
+     "nextBeat": "d3_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b4",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:20",
+     "text": [
+      "She shows you the sign-off slip for the July corrections, initialled O.L.",
+      "On cue, a big man in an oil-stained coat crosses the lobby, signing papers as he walks. ‘Chief Engineer Lind,’ she murmurs."
+     ],
+     "addClue": {
+      "id": "c_ol_initials",
+      "title": "Initialled O.L.",
+      "day": 3,
+      "description": "The July log corrections were authorised on a slip initialled ‘O.L.’, matching Chief Engineer Oskar Lind."
+     },
+     "addPerson": {
+      "id": "p_lind",
+      "name": "Oskar Lind",
+      "role": "Chief Engineer, Coastal Intake",
+      "day": 3,
+      "description": "Big, gruff, dislikes the press. Keeps the intake station log. His initials are on the July corrections."
+     },
+     "choices": [
+      {
+       "label": "Ask Lind about the July corrections",
+       "nextBeat": "d3_b5a",
+       "proofDelta": 1,
+       "attentionDelta": 3
+      },
+      {
+       "label": "Watch what he signs with",
+       "nextBeat": "d3_b5b",
+       "proofDelta": 2,
+       "attentionDelta": -1,
+       "addClue": {
+        "id": "c_lind_pencil",
+        "title": "Soft pencil",
+        "day": 3,
+        "description": "Lind signs everything in soft carpenter’s pencil, smudged by his thumb."
+       }
+      },
+      {
+       "label": "Let him pass and keep your head down",
+       "nextBeat": "d3_b5c",
+       "proofDelta": 1,
+       "attentionDelta": -6
+      }
+     ]
+    },
+    {
+     "id": "d3_b5a",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:25",
+     "text": [
+      "‘I don’t talk to the Ledger,’ Lind says, not breaking stride. ‘You lot print what you’re handed and call it news.’",
+      "His neck has gone a dark, mottled red. Guilty, or only furious at being asked. From three paces, you honestly can’t tell."
+     ],
+     "nextBeat": "d3_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b5b",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:25",
+     "text": [
+      "You stay by the pillar and watch. Lind signs six sheets without stopping, bracing each one on his forearm.",
+      "Every signature is in soft carpenter’s pencil, the grey smudged by his thumb. He doesn’t own a pen, by the look of his pockets."
+     ],
+     "nextBeat": "d3_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b5c",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:25",
+     "text": [
+      "He passes close enough for you to smell machine oil and cold tea. You let him go.",
+      "Nobody looks twice at a junior from the Ledger, with a cheap notebook and a damp coat. For once, that feels useful rather than insulting."
+     ],
+     "nextBeat": "d3_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b6",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 11:40",
+     "text": [
+      "At the doors, a silver-haired man offers his hand. ‘Ettore Vallis, Deputy Director. I read every Ledger. Every word.’",
+      "He holds the handshake a moment too long, smiling as if you share a joke. ‘Do give Corrado my regards.’"
+     ],
+     "addPerson": {
+      "id": "p_vallis",
+      "name": "Ettore Vallis",
+      "role": "Deputy Director, VCPW",
+      "day": 3,
+      "description": "Silver-haired, charming, precise. Calls your editor by his first name. Reads every Ledger."
+     },
+     "nextBeat": "d3_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d3_b7",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 22:40",
+     "text": [
+      "Fenn sends you to the Printworks with late tender copy. The floor shakes with the rotary press, and the air tastes of hot ink.",
+      "The night compositor, Ada Pell, reads your pages faster than you wrote them, and finds two errors."
+     ],
+     "addPerson": {
+      "id": "p_ada",
+      "name": "Ada Pell",
+      "role": "Night compositor, Printworks",
+      "day": 3,
+      "description": "Sets the Ledger in type every night. Sharp, dry, misses nothing on a page."
+     },
+     "choices": [
+      {
+       "label": "Stay and help her set the tenders",
+       "nextBeat": "d3_b8a",
+       "proofDelta": 0,
+       "attentionDelta": -1,
+       "setFlags": {
+        "ada_trust": true
+       }
+      },
+      {
+       "label": "Hand over the copy and catch the tram",
+       "nextBeat": "d3_b8b",
+       "proofDelta": 0,
+       "attentionDelta": -2
+      }
+     ]
+    },
+    {
+     "id": "d3_b8a",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:50",
+     "text": [
+      "You set type beside her until your fingers are black. Ada doesn’t ask why a tenders clerk stays this late.",
+      "As you leave she says, without looking up, ‘This press prints whatever is locked in the forme. Not what anyone wishes. Remember that.’"
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d3_b8b",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 22:50",
+     "text": [
+      "Ada nods without looking up and corrects your errors with a pencil stub.",
+      "Behind her the press eats paper by the mile, printing whatever it’s fed, and doesn’t care what. You catch the last tram home, ink on your cuffs."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 4,
+   "title": "Berth 4",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "Berth 4’s solvent drums go to the intake and come back empty within the hour. The sample has to be tested by someone.",
+   "beats": [
+    {
+     "id": "d4_b1",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 10:00",
+     "text": [
+      "Berth 4 is a concrete canyon with a ship in it, propped on timber like a patient on a table.",
+      "Foreman Gianni Basso walks you along the gantry, proud of his hull crews. He talks the way some men smoke: constantly, for comfort."
+     ],
+     "addPerson": {
+      "id": "p_basso",
+      "name": "Gianni Basso",
+      "role": "Foreman, Berth 4 Drydock",
+      "day": 4,
+      "description": "Talkative, proud, nervous of VCPW. Runs the hull-cleaning crews."
+     },
+     "nextBeat": "d4_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d4_b2",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 10:20",
+     "text": [
+      "Below, masked crews spray hulls with degreaser. Blue drums stand in rows, stencilled VCPW DISPOSAL.",
+      "Basso lowers his voice. ‘VCPW phoned this morning. Said a Ledger reporter might come.’"
+     ],
+     "choices": [
+      {
+       "label": "Ask him what exactly VCPW told him",
+       "nextBeat": "d4_b3a",
+       "proofDelta": 14,
+       "attentionDelta": 4,
+       "addClue": {
+        "id": "c_leak",
+        "title": "Somebody talked",
+        "day": 4,
+        "description": "VCPW warned Basso about a ‘bottle’ before you arrived. You had mentioned the bottle to only one person."
+       },
+       "requiresFlag": "told_fenn"
+      },
+      {
+       "label": "Ask where the drums go",
+       "nextBeat": "d4_b3b",
+       "proofDelta": 8,
+       "attentionDelta": 5
+      },
+      {
+       "label": "Admire the ship and change the subject",
+       "nextBeat": "d4_b3c",
+       "proofDelta": 2,
+       "attentionDelta": 0,
+       "setFlags": {
+        "basso_trust": true
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4_b3a",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 10:25",
+     "text": [
+      "‘The Deputy Director’s office,’ Basso says. ‘They said you’d been fooled by some madwoman with a bottle. Said to be kind to you, but not too helpful.’",
+      "You stop on the gantry. You told exactly one person about the bottle."
+     ],
+     "nextBeat": "d4_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d4_b3b",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 10:25",
+     "text": [
+      "‘Intake takes them. Their lorry, their problem.’ He shrugs, but his eyes go to the drums.",
+      "‘Funny thing, though. The drums come back empty inside an hour. And the intake’s ten minutes away. You do the sums. I don’t.’"
+     ],
+     "nextBeat": "d4_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d4_b3c",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 10:25",
+     "text": [
+      "Basso warms at once, rattling off tonnage, keel depths, the year his father riveted her sister ship.",
+      "On the way down he says, unprompted, ‘I keep copies of everything, you know. Habit. My father kept nothing, and they cheated him for thirty years.’"
+     ],
+     "nextBeat": "d4_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d4_b4",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 11:00",
+     "text": [
+      "In the site hut he lets you see the day book. Solvent drums out, twenty every week, signed for by VCPW Intake.",
+      "You do the arithmetic in the margin of your notebook. Enough each season to fill a public swimming pool."
+     ],
+     "addClue": {
+      "id": "c_solvent_drums",
+      "title": "Weekly drums",
+      "day": 4,
+      "description": "Berth 4 sends degreaser solvent drums to VCPW Intake every week ‘for disposal’. They return empty within the hour."
+     },
+     "nextBeat": "d4_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d4_b5",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 13:00",
+     "text": [
+      "At the shelter you turn the bottle in your hands. It needs testing by someone who doesn’t answer to VCPW.",
+      "You’re not sure such a person exists in Port Varenna."
+     ],
+     "choices": [
+      {
+       "label": "Hand it in at the Port Health lab today",
+       "nextBeat": "d4_b6a",
+       "proofDelta": 0,
+       "attentionDelta": 3,
+       "setFlags": {
+        "sample_dispensary": true
+       }
+      },
+      {
+       "label": "Post it to the regional lab in Castelmar",
+       "nextBeat": "d4_b6b",
+       "proofDelta": 2,
+       "attentionDelta": 0,
+       "setFlags": {
+        "sample_posted": true
+       }
+      },
+      {
+       "label": "Keep it in your fridge for now",
+       "nextBeat": "d4_b6c",
+       "proofDelta": 1,
+       "attentionDelta": -6,
+       "setFlags": {
+        "sample_kept": true
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4_b6a",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 14:00",
+     "text": [
+      "At the Port Health Dispensary hatch, a technician logs the bottle and asks your name and paper. ‘Two days.’",
+      "Behind him, a doctor in rimless spectacles looks up from a ledger as you spell your name, and keeps looking after you have finished."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d4_b6b",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 20:30",
+     "text": [
+      "You pack the bottle in sawdust inside a biscuit tin, addressed to the Regional Hydrographic Laboratory, Castelmar, across the bay.",
+      "The postmistress weighs it without interest and charges you a day’s lunch money. A week, she says. At most."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d4_b6c",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 20:30",
+     "text": [
+      "The bottle goes in your fridge, between the milk and a tin of anchovies.",
+      "Safer there than anywhere official, you tell yourself, six floors up with a lock that a child could open. You don’t quite believe it, and you check the door twice."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 5,
+   "title": "Withdrawn by Order",
+   "tag": "VCPW & Civic Interiors",
+   "endNote": "Dr Marrone’s report was withdrawn by the Deputy Director, and Fenn has spiked your paragraph. Someone wants you at Ward 3.",
+   "beats": [
+    {
+     "id": "d5_b1",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:15",
+     "text": [
+      "The Municipal Records Annex keeps everything the city would rather forget, in alphabetical order, under a ceiling stained like an old map.",
+      "The clerk, Marta Ilic, has ink on her cuffs and the patience of a saint. She asks what you need, and doesn’t ask why."
+     ],
+     "addPerson": {
+      "id": "p_marta",
+      "name": "Marta Ilic",
+      "role": "Clerk, Municipal Records Annex",
+      "day": 5,
+      "description": "Precise, quiet, careful about who is watching. Knows where every file in the Annex lives."
+     },
+     "nextBeat": "d5_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d5_b2",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:40",
+     "text": [
+      "Marta finds Dr Marrone’s index card. Report HM-71/4, ‘Intake Solvent Survey’, filed 2 September.",
+      "Stamped across it in red: WITHDRAWN BY ORDER OF THE DEPUTY DIRECTOR. The report itself is not on the shelf. The space it left is."
+     ],
+     "addClue": {
+      "id": "c_hm71",
+      "title": "Report HM-71/4",
+      "day": 5,
+      "description": "Dr Marrone’s ‘Intake Solvent Survey’, filed 2 September, withdrawn by order of the Deputy Director. The report itself is gone."
+     },
+     "choices": [
+      {
+       "label": "Ask to see her staff file too",
+       "nextBeat": "d5_b3a",
+       "proofDelta": 4,
+       "attentionDelta": 3,
+       "addClue": {
+        "id": "c_staff_card",
+        "title": "Staff medical card",
+        "day": 5,
+        "description": "VCPW staff card for Dr Livia Marrone, 38: blood group A, spectacles for distance, small scar on left wrist."
+       }
+      },
+      {
+       "label": "Copy the card and thank Marta",
+       "nextBeat": "d5_b3b",
+       "proofDelta": 2,
+       "attentionDelta": 2,
+       "setFlags": {
+        "marta_trust": true
+       }
+      }
+     ]
+    },
+    {
+     "id": "d5_b3a",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:55",
+     "text": [
+      "Marta hesitates, then brings a thin buff folder. A typed staff medical card: age 38, blood group A, spectacles for distance, a small scar on the left wrist.",
+      "No resignation letter. No forwarding address. Nothing after August at all."
+     ],
+     "nextBeat": "d5_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d5_b3b",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:55",
+     "text": [
+      "You copy the card by hand, slowly, while Marta watches the door.",
+      "‘Nobody’s asked for her in weeks,’ she says, so quietly you almost miss it. ‘And last month somebody asked me to forget she existed. Politely. In writing.’"
+     ],
+     "nextBeat": "d5_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d5_b4",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 14:30",
+     "text": [
+      "Back at the Ledger, your draft paragraph lies on Fenn’s desk, slashed through in blue pencil.",
+      "‘Sad business, Marrone,’ he says, not unkindly. ‘A breakdown, I hear. Nerves. We don’t kick people when they’re down. Not in this paper.’"
+     ],
+     "addClue": {
+      "id": "c_fenn_breakdown",
+      "title": "‘A breakdown’",
+      "day": 5,
+      "description": "Fenn said Dr Marrone had ‘a breakdown’. The VCPW release said only that she resigned and left."
+     },
+     "choices": [
+      {
+       "label": "Ask who told him about a breakdown",
+       "nextBeat": "d5_b5a",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      },
+      {
+       "label": "Agree, and go back to the tenders",
+       "nextBeat": "d5_b5b",
+       "proofDelta": 0,
+       "attentionDelta": -6
+      }
+     ]
+    },
+    {
+     "id": "d5_b5a",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 14:35",
+     "text": [
+      "‘People talk,’ Fenn says, too quickly. ‘The release said she resigned. Draw your own conclusions, privately.’",
+      "He hands you a stack of turbine tenders thick as a brick. ‘Your beat. Not hydrology. Not nerves. Tenders.’"
+     ],
+     "nextBeat": "d5_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d5_b5b",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 14:35",
+     "text": [
+      "Fenn relaxes and pats your shoulder. ‘Good. Tenders by Friday.’",
+      "Back at your pillar, you notice what bothers you. The release never said breakdown. You write the word in your notebook and underline it twice."
+     ],
+     "nextBeat": "d5_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d5_b6",
+     "sceneId": "loc_promenade",
+     "imageSrc": null,
+     "location": "Concrete Promenade (Dusk) · 18:40",
+     "text": [
+      "On the promenade, someone has chalked on the bench where you eat lunch: WARD 3 · PORT HEALTH.",
+      "The chalk is the same yellow as the marks at the outfall. At the far end of the concrete, a grey coat turns the corner."
+     ],
+     "addClue": {
+      "id": "c_ward3_note",
+      "title": "Chalk on the bench",
+      "day": 5,
+      "description": "Chalked on your lunch bench on the promenade: ‘WARD 3 · PORT HEALTH’. Same yellow chalk as at the outfall."
+     },
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 6,
+   "title": "Ward 3",
+   "tag": "VCPW & Civic Interiors",
+   "endNote": "Ward 3 holds a sedated patient under Dr Marrone’s name, and the chart is countersigned by VCPW.",
+   "beats": [
+    {
+     "id": "d6_b1",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:00",
+     "text": [
+      "The Port Health Dispensary smells of carbolic and boiled cabbage. Visiting hour; old men in dressing gowns doze along the benches.",
+      "Ward 3 is at the end of a tiled corridor, behind a door with a wired-glass window and a key on the outside."
+     ],
+     "nextBeat": "d6_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b2",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:05",
+     "text": [
+      "A nurse stops you. Her badge says Ruggeri. ‘Ward 3 is closed to visitors.’",
+      "Through the glass, a dark-haired woman sleeps in the end bed."
+     ],
+     "addPerson": {
+      "id": "p_pia",
+      "name": "Pia Ruggeri",
+      "role": "Night nurse, Port Health Dispensary",
+      "day": 6,
+      "description": "Careful, kind, uneasy about Ward 3. Works the late shift."
+     },
+     "choices": [
+      {
+       "label": "Collect your lab result at the hatch",
+       "nextBeat": "d6_b3c",
+       "proofDelta": 0,
+       "attentionDelta": 0,
+       "setFlags": {
+        "got_clean_result": true
+       },
+       "addClue": {
+        "id": "c_clean_result",
+        "title": "Port Health result",
+        "day": 6,
+        "description": "Port Health lab result for your V7 bottle: ‘within permitted limits’. Signed Dr A. Hoek. Your name noted in the margin."
+       },
+       "requiresFlag": "sample_dispensary",
+       "requiresNotFlag": "got_clean_result"
+      },
+      {
+       "label": "Tell her the truth about why you came",
+       "nextBeat": "d6_b3a",
+       "proofDelta": 2,
+       "attentionDelta": -1,
+       "setFlags": {
+        "pia_trust": true
+       }
+      },
+      {
+       "label": "Say you’re family, here for Livia",
+       "nextBeat": "d6_b3b",
+       "proofDelta": 0,
+       "attentionDelta": 4
+      }
+     ]
+    },
+    {
+     "id": "d6_b3c",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:08",
+     "text": [
+      "The technician slides a form across: ‘Sample V7: within permitted limits.’ Signed A. Hoek.",
+      "Your name and paper are written in the margin, underlined twice, as if for someone else’s attention. You fold it away and walk back to Nurse Ruggeri."
+     ],
+     "nextBeat": "d6_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b3a",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:10",
+     "text": [
+      "Pia listens without interrupting, arms folded over her clipboard. Then she glances down the corridor, both ways.",
+      "‘Her chart is on the hook by the door,’ she says. ‘I’m going to fetch linen. It takes me two minutes. Sometimes three.’"
+     ],
+     "nextBeat": "d6_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b3b",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:10",
+     "text": [
+      "‘Family.’ Pia’s face closes like a shutter. ‘Then you’ll know her blood group. For the transfusion form.’",
+      "You don’t. She lets you in anyway, perhaps out of pity, but she stands at your elbow and watches your hands."
+     ],
+     "nextBeat": "d6_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b4",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:12",
+     "text": [
+      "The chart: MARRONE, L. Admitted 14 September, 02:10. Nervous exhaustion, persecutory ideas. Sedation nightly. Blood group O.",
+      "Signed Dr A. Hoek. Countersigned, for VCPW, E. Vallis. You didn’t know utilities countersigned charts."
+     ],
+     "addClue": {
+      "id": "c_ward3_chart",
+      "title": "Ward 3 chart",
+      "day": 6,
+      "description": "‘Marrone, L.’, admitted 14 Sept, 02:10. ‘Nervous exhaustion, persecutory ideas.’ Blood group O. Signed Dr Hoek, countersigned E. Vallis for VCPW."
+     },
+     "nextBeat": "d6_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b5",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:15",
+     "text": [
+      "The woman stirs and reads the chart from the bed, without glasses. ‘That’s not my name,’ she whispers, and sinks back.",
+      "Pia, back with linen, says quietly, ‘She says it every day. Dr Hoek writes it down as a symptom.’"
+     ],
+     "nextBeat": "d6_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d6_b6",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 15:25",
+     "text": [
+      "A doctor with rimless spectacles fills the doorway. ‘Dr Hoek. This patient is not receiving.’",
+      "His voice is mild, almost bored. ‘The Ledger, isn’t it? Mr Vallis said you might call. He was right about most things.’"
+     ],
+     "addPerson": {
+      "id": "p_hoek",
+      "name": "Dr Anselm Hoek",
+      "role": "Duty physician, Port Health Dispensary",
+      "day": 6,
+      "description": "Mild, rimless spectacles. Signed the Ward 3 chart. Knew you were coming."
+     },
+     "choices": [
+      {
+       "label": "Ask why VCPW countersigns a patient chart",
+       "nextBeat": "d6_b7a",
+       "proofDelta": 8,
+       "attentionDelta": 6
+      },
+      {
+       "label": "Apologise and leave quietly",
+       "nextBeat": "d6_b7b",
+       "proofDelta": 0,
+       "attentionDelta": -6
+      }
+     ]
+    },
+    {
+     "id": "d6_b7a",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 16:30",
+     "text": [
+      "‘Occupational health. She was their employee.’ Hoek walks you to the street door himself, a hand light on your elbow.",
+      "At the Ring Road shelter, a grey Fiat idles across the street. When your tram comes, it pulls out behind it."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d6_b7b",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 16:30",
+     "text": [
+      "You apologise your way out. At the shelter you replay the whisper until it loses its shape.",
+      "That’s not my name. Across the street a grey Fiat idles, its driver reading a newspaper he never turns."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 7,
+   "title": "Two Cups on the Drainer",
+   "tag": "City & Night",
+   "endNote": "Dr Marrone’s half-sister stayed in the flat in September. She, too, has vanished.",
+   "beats": [
+    {
+     "id": "d7_b1",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:00",
+     "text": [
+      "Dr Marrone’s building is a pale slab off Via Ostro. Six flights, no lift, a smell of floor polish and frying onions.",
+      "The landlady, Signora Brun, opens the flat with a key on a shoelace and stays in the doorway, arms folded, deciding whether you’re a thief."
+     ],
+     "nextBeat": "d7_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b2",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:10",
+     "text": [
+      "The flat is tidy in the way of somewhere left suddenly. Two cups on the drainer.",
+      "A pair of spectacles lies folded on the desk, lenses thick for distance."
+     ],
+     "choices": [
+      {
+       "label": "Look at the photographs on the dresser",
+       "nextBeat": "d7_b3a",
+       "proofDelta": 2,
+       "attentionDelta": -1,
+       "addClue": {
+        "id": "c_photo",
+        "title": "Ferry deck photograph",
+        "day": 7,
+        "description": "Photo in Dr Marrone’s flat: two dark-haired women on a ferry deck, strikingly alike. On the back: ‘L. and N., Castelmar, 1968’."
+       }
+      },
+      {
+       "label": "Search her desk for the report",
+       "nextBeat": "d7_b3b",
+       "proofDelta": 4,
+       "attentionDelta": 3,
+       "addClue": {
+        "id": "c_blotter",
+        "title": "The blotter",
+        "day": 7,
+        "description": "Mirror-writing on Dr Marrone’s desk blotter: ‘V7 bypass. Night runs. Who authorises?’"
+       }
+      },
+      {
+       "label": "Ask Signora Brun about her last week",
+       "nextBeat": "d7_b3c",
+       "proofDelta": 2,
+       "attentionDelta": -2
+      }
+     ]
+    },
+    {
+     "id": "d7_b3a",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:15",
+     "text": [
+      "Two women on a ferry deck, laughing into the wind, scarves flying. They are so alike you look twice, then a third time.",
+      "On the back, in pencil: L. and N., Castelmar, 1968. One of them is wearing spectacles. You can’t tell which."
+     ],
+     "nextBeat": "d7_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b3b",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:15",
+     "text": [
+      "No report. Whoever came for her things knew what to take.",
+      "But the green blotter keeps her last notes in mirror-writing. Held up to the window, the words turn the right way round: V7 bypass. Night runs. Who authorises?"
+     ],
+     "nextBeat": "d7_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b3c",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:15",
+     "text": [
+      "Signora Brun sits on the bed and talks, relieved to. The Dottoressa worked late, came home wet through, never once complained about the stairs.",
+      "‘Then September,’ she says, lowering her voice, ‘and the sister.’"
+     ],
+     "nextBeat": "d7_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b4",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 10:40",
+     "text": [
+      "‘Her half-sister Nina stayed in September,’ says Signora Brun. ‘Like two drops of water, those girls. I mixed them up on the stairs.’",
+      "‘Then a man from the utility came for Nina’s things. Gone abroad, he said. For her nerves.’"
+     ],
+     "addClue": {
+      "id": "c_half_sister",
+      "title": "The half-sister",
+      "day": 7,
+      "description": "Dr Marrone’s half-sister stayed in the flat in September. The two look very alike. A ‘utility man’ said she went abroad."
+     },
+     "addPerson": {
+      "id": "p_nina",
+      "name": "Nina Sarto",
+      "role": "Livia Marrone’s half-sister",
+      "day": 7,
+      "description": "Younger half-sister. Stayed in Livia’s flat in September. Said to have gone abroad. Not seen since."
+     },
+     "nextBeat": "d7_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b5",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:00",
+     "text": [
+      "Post on your stairwell tends to walk, so Sandro keeps letters behind the till for his regulars.",
+      "He sets down your coffee and checks the pigeonhole."
+     ],
+     "choices": [
+      {
+       "label": "Open the envelope from Castelmar",
+       "nextBeat": "d7_b6a",
+       "proofDelta": 6,
+       "attentionDelta": 0,
+       "addClue": {
+        "id": "c_lab_result",
+        "title": "Castelmar lab result",
+        "day": 7,
+        "description": "Regional lab, Castelmar: your V7 sample contains chlorinated solvent at about forty times the safe drinking limit."
+       },
+       "requiresFlag": "sample_posted"
+      },
+      {
+       "label": "Post the bottle to Castelmar now",
+       "nextBeat": "d7_b6b",
+       "proofDelta": 0,
+       "attentionDelta": -2,
+       "setFlags": {
+        "sample_posted_late": true
+       },
+       "requiresFlag": "sample_kept"
+      },
+      {
+       "label": "Drink your coffee and think",
+       "nextBeat": "d7_b6c",
+       "proofDelta": 1,
+       "attentionDelta": -2
+      }
+     ]
+    },
+    {
+     "id": "d7_b6a",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:05",
+     "text": [
+      "Typed, unhurried, devastating: chlorinated solvent, roughly forty times the safe limit for drinking water.",
+      "‘Please advise source urgently.’ You read it three times. Sandro refills your cup without a word, and you notice you haven’t touched the first one."
+     ],
+     "nextBeat": "d7_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b6b",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:05",
+     "text": [
+      "You buy a biscuit tin off Sandro, pack the bottle in paper napkins and post it from the box on the corner.",
+      "A week, the postmistress says, if the ferry runs. You hope you have a week. You hope the bottle does."
+     ],
+     "nextBeat": "d7_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b6c",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:05",
+     "text": [
+      "Nothing for you today. You draw the facts on a napkin as if they were a circuit diagram.",
+      "Two sisters. One flat. One bed in Ward 3. One woman at the seawall. However you draw the lines, they won’t quite close."
+     ],
+     "nextBeat": "d7_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d7_b7",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:40",
+     "text": [
+      "Outside, fog has swallowed the ring road. You walk back past the bond posters, one every fifty metres.",
+      "CLEAN WATER, SOUND INVESTMENT. On one of them, someone has scratched a question mark after it with a key."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 8,
+   "title": "Manifests",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "A drydock manifest carries Dr Marrone’s signature, dated after her admission. Fenn lunches with Vallis.",
+   "beats": [
+    {
+     "id": "d8_b1",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 07:30",
+     "text": [
+      "Before the shift horn you’re back at Berth 4. The ship has gone; the dock is a dry grey bowl puddled with rainbow water.",
+      "Basso is in the site hut with a thermos, looking like a man who slept badly and expects to again."
+     ],
+     "nextBeat": "d8_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b2",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 07:40",
+     "text": [
+      "He watches you over the rim of his cup and, for once, says nothing.",
+      "The kettle ticks as it cools. Outside, a crane swings empty."
+     ],
+     "choices": [
+      {
+       "label": "Remind him he keeps copies of everything",
+       "nextBeat": "d8_b3a",
+       "proofDelta": 2,
+       "attentionDelta": 0,
+       "requiresFlag": "basso_trust"
+      },
+      {
+       "label": "Show him the Castelmar lab result",
+       "nextBeat": "d8_b3b",
+       "proofDelta": 1,
+       "attentionDelta": 2,
+       "requiresEvidence": "c_lab_result"
+      },
+      {
+       "label": "Ask to see the drum manifests",
+       "nextBeat": "d8_b3c",
+       "proofDelta": 0,
+       "attentionDelta": 9
+      }
+     ]
+    },
+    {
+     "id": "d8_b3a",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 07:45",
+     "text": [
+      "Basso laughs once, without humour. ‘You listened. Nobody listens to me.’",
+      "He unlocks a drawer under the kettle. ‘Carbons. Every manifest since spring, in date order. In case someone ever asked. I didn’t think it would be the Ledger.’"
+     ],
+     "nextBeat": "d8_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b3b",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 07:45",
+     "text": [
+      "He reads it twice, lips moving at ‘forty times’. Then he sets it down very gently.",
+      "‘My grandson drinks that water,’ he says. He unlocks a drawer under the kettle. ‘Carbons. Every manifest since spring. Take your time.’"
+     ],
+     "nextBeat": "d8_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b3c",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 07:45",
+     "text": [
+      "‘Officially, no,’ Basso says, and drinks his coffee.",
+      "Then he sighs and unlocks a drawer under the kettle. ‘Unofficially, you can look while I go and find my glasses. They’re usually in the other hut. It takes a while.’"
+     ],
+     "nextBeat": "d8_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b4",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 08:00",
+     "text": [
+      "Each weekly manifest says the same: twenty drums of degreaser, received by VCPW Intake for disposal.",
+      "Most are signed by the same lorry driver, a scrawl like a cardiogram. One, from mid-September, is signed differently, in a neat upright hand."
+     ],
+     "nextBeat": "d8_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b5",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 08:05",
+     "text": [
+      "‘Inspected 16.IX. Contents to Valve 7 bypass. L. Marrone.’",
+      "‘She came at dawn, I remember,’ Basso says from the doorway. ‘Headscarf. Wouldn’t say a word. Signed, photographed the drums, and left.’"
+     ],
+     "addClue": {
+      "id": "c_manifest_16",
+      "title": "Manifest of 16 September",
+      "day": 8,
+      "description": "Drydock manifest: ‘Inspected 16.IX. Contents to Valve 7 bypass. L. Marrone.’ Basso recalls a woman who signed at dawn without speaking."
+     },
+     "choices": [
+      {
+       "label": "Take the carbon with you",
+       "nextBeat": "d8_b6a",
+       "proofDelta": 8,
+       "attentionDelta": 6
+      },
+      {
+       "label": "Copy it out and leave the carbon",
+       "nextBeat": "d8_b6b",
+       "proofDelta": 2,
+       "attentionDelta": 0
+      }
+     ]
+    },
+    {
+     "id": "d8_b6a",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 08:10",
+     "text": [
+      "Basso swallows and lets you. ‘If they ask, you stole it. I was looking for my glasses.’",
+      "It goes inside your notebook, flat against the cover, where it feels heavier than paper has any right to."
+     ],
+     "nextBeat": "d8_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b6b",
+     "sceneId": "loc_drydock",
+     "imageSrc": null,
+     "location": "Berth 4 Drydock · 08:10",
+     "text": [
+      "You copy it word for word, then the signature, stroke by stroke, the way you once copied tables of tide heights for a living.",
+      "Basso locks the drawer and pockets the key."
+     ],
+     "nextBeat": "d8_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d8_b7",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:10",
+     "text": [
+      "At Bar Centrale you take the stool by the window, notebook under your elbow.",
+      "In the back booth, Fenn is lunching with Ettore Vallis. Vallis is laughing. Fenn is not."
+     ],
+     "addClue": {
+      "id": "c_fenn_vallis",
+      "title": "The back booth",
+      "day": 8,
+      "description": "Fenn and Deputy Director Vallis lunching together in the back booth at Bar Centrale."
+     },
+     "choices": [
+      {
+       "label": "Walk over and say hello",
+       "nextBeat": "d8_b8a",
+       "proofDelta": 2,
+       "attentionDelta": 9
+      },
+      {
+       "label": "Ask Sandro how often they meet",
+       "nextBeat": "d8_b8b",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      },
+      {
+       "label": "Slip out before they see you",
+       "nextBeat": "d8_b8c",
+       "proofDelta": 2,
+       "attentionDelta": 2,
+       "setFlags": {
+        "saw_envelope": true
+       }
+      }
+     ]
+    },
+    {
+     "id": "d8_b8a",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:15",
+     "text": [
+      "Fenn half rises, napkin in hand, then sits again. Vallis doesn’t move at all.",
+      "‘Our diligent junior,’ he says warmly. ‘Corrado tells me you’ve been everywhere this week. Port Varenna is a very small town to be everywhere in.’"
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d8_b8b",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:15",
+     "text": [
+      "Sandro polishes a glass that is already clean. ‘Thursdays, since the summer. Same booth.’",
+      "He sets the glass down. ‘Mr Vallis pays. Always cash. Always a big tip, so that I don’t hear anything.’ He lets that sit."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d8_b8c",
+     "sceneId": "loc_cafe",
+     "imageSrc": null,
+     "location": "Bar Centrale · 13:15",
+     "text": [
+      "You slip out before the bell over the door can ring, and watch from across the street.",
+      "Through the glass, Vallis slides a fat envelope across the table. Fenn puts it inside his jacket without looking at it, the way you’d pocket change."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 9,
+   "title": "Load Curve",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "The Chief Engineer is cleared. Dr Marrone’s key opened the intake sample room after she was admitted to Ward 3.",
+   "beats": [
+    {
+     "id": "d9_b1",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 06:50",
+     "text": [
+      "The grey Fiat is outside your building again, wipers going though it isn’t raining.",
+      "It follows your tram to the Ring Road shelter and parks across the road with its engine running."
+     ],
+     "choices": [
+      {
+       "label": "Write down its plate and stare back",
+       "nextBeat": "d9_b2a",
+       "proofDelta": 0,
+       "attentionDelta": 3,
+       "addClue": {
+        "id": "c_fiat_plate",
+        "title": "The grey Fiat",
+        "day": 9,
+        "description": "A grey Fiat has followed you since Ward 3. Its plate carries the VP prefix of the VCPW motor pool."
+       }
+      },
+      {
+       "label": "Double back through the fish market",
+       "nextBeat": "d9_b2b",
+       "proofDelta": 0,
+       "attentionDelta": -3
+      }
+     ]
+    },
+    {
+     "id": "d9_b2a",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 06:55",
+     "text": [
+      "You write the plate slowly, where the driver can see you doing it. It starts VP: the VCPW motor pool.",
+      "He folds his newspaper and pulls away without hurry, as if he has made his point too, and it was the same point."
+     ],
+     "nextBeat": "d9_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b2b",
+     "sceneId": "loc_tram_stop",
+     "imageSrc": null,
+     "location": "Ring Road Transit Shelter · 06:55",
+     "text": [
+      "You lose the Fiat among the fish stalls, ducking under awnings dripping brine, and catch a bus from the far side.",
+      "Your shoes smell of mackerel all morning, but nobody follows you up the hill."
+     ],
+     "nextBeat": "d9_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b3",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 09:30",
+     "text": [
+      "Hillside Transformer Yard hums above the city like a steel cage. Lind is in the control hut, eating bread off a newspaper.",
+      "‘The Ledger,’ he says. ‘Come to ask why I forged my own log?’"
+     ],
+     "choices": [
+      {
+       "label": "Mention his soft pencil",
+       "nextBeat": "d9_b4a",
+       "proofDelta": 6,
+       "attentionDelta": -2,
+       "requiresEvidence": "c_lind_pencil"
+      },
+      {
+       "label": "Show him the manifest from the 16th",
+       "nextBeat": "d9_b4b",
+       "proofDelta": 3,
+       "attentionDelta": 1,
+       "requiresEvidence": "c_manifest_16"
+      },
+      {
+       "label": "Ask him straight: did he rewrite July?",
+       "nextBeat": "d9_b4c",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      }
+     ]
+    },
+    {
+     "id": "d9_b4a",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 09:35",
+     "text": [
+      "‘Pencil,’ Lind repeats, and something in his face unlocks. ‘Thirty years, I’ve never owned a pen.’",
+      "‘Green ink is office ink. Upstairs ink. Deputy Director ink.’ He wipes his hands and drags a fat ledger across the desk to you."
+     ],
+     "nextBeat": "d9_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b4b",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 09:35",
+     "text": [
+      "Lind stares at the signature a long time. ‘The sixteenth? She was in hospital by then. So they told us, at a staff meeting, with biscuits.’",
+      "He wipes his hands and drags a fat ledger across the desk."
+     ],
+     "nextBeat": "d9_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b4c",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 09:35",
+     "text": [
+      "‘No.’ He chews, swallows, considers you. ‘And you won’t believe me, because nobody believes engineers until something floods.’",
+      "He drags a fat ledger across the desk. ‘So here. Yard logs. Mine. In pencil.’"
+     ],
+     "nextBeat": "d9_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b5",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 09:50",
+     "text": [
+      "On all three rewritten July dates, the yard log has Lind up here all night, nursing a failed transformer, his pencil notes every half hour.",
+      "He could not have touched the intake log. Someone borrowed his initials."
+     ],
+     "addClue": {
+      "id": "c_lind_alibi",
+      "title": "Lind’s alibi",
+      "day": 9,
+      "description": "Yard log: Lind was at the transformer yard all night on all three rewritten July dates. The intake corrections were not his."
+     },
+     "nextBeat": "d9_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b6",
+     "sceneId": "loc_substation",
+     "imageSrc": null,
+     "location": "Hillside Transformer Yard · 10:05",
+     "text": [
+      "Another column logs the intake sample-room door, wired through the yard. Key 12, at 04:50, on 19 and 22 September.",
+      "Lind taps it with a thick finger. ‘Twelve was Marrone’s key. Nobody ever took it back. Nobody thought to.’"
+     ],
+     "addClue": {
+      "id": "c_key12",
+      "title": "Key 12",
+      "day": 9,
+      "description": "Dr Marrone’s Key 12 opened the intake sample room at 04:50 on 19 and 22 September."
+     },
+     "nextBeat": "d9_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d9_b7",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 22:00",
+     "text": [
+      "At home you lay it out on the bed. Admitted on the 14th. Signing manifests on the 16th. Her key on the 19th and 22nd.",
+      "Either Ward 3 has very loose doors, or the paperwork is wrong."
+     ],
+     "choices": [
+      {
+       "label": "Open the late post from Castelmar",
+       "nextBeat": "d9_b8a",
+       "proofDelta": 8,
+       "attentionDelta": 0,
+       "addClue": {
+        "id": "c_lab_result",
+        "title": "Castelmar lab result",
+        "day": 9,
+        "description": "Regional lab, Castelmar: your V7 sample contains chlorinated solvent at about forty times the safe drinking limit."
+       },
+       "requiresFlag": "sample_posted_late"
+      },
+      {
+       "label": "Turn out the light",
+       "nextBeat": "d9_b8b",
+       "proofDelta": 0,
+       "attentionDelta": 1
+      }
+     ]
+    },
+    {
+     "id": "d9_b8a",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 22:10",
+     "text": [
+      "Sandro sent the envelope up with a neighbour’s boy. The Castelmar lab: chlorinated solvent, roughly forty times the safe limit for drinking water.",
+      "You lie awake listening to the pipes knock in the wall."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d9_b8b",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 22:10",
+     "text": [
+      "You lie awake listening to the pipes knock in the wall, the whole building drinking.",
+      "Somewhere below, a tap runs for a long time, then stops. You think of a schoolboy at a fountain, and don’t sleep."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 10,
+   "title": "Low Tide",
+   "tag": "Harbour & Industrial Zone",
+   "endNote": "The silent woman at the seawall is Dr Livia Marrone. Her half-sister lies in Ward 3 under Livia’s name.",
+   "beats": [
+    {
+     "id": "d10_b1",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 04:40",
+     "text": [
+      "You’re on the East Seawall before light, with everything you have in your coat. The outfall breathes its rainbow onto the stones.",
+      "At ten to five, a grey coat comes down the iron ladder with a sampling bottle, moving like someone who has done it a thousand times."
+     ],
+     "nextBeat": "d10_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b2",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 04:55",
+     "text": [
+      "She fills the bottle, labels it, and only then sees you.",
+      "She doesn’t run. She waits, as she did that first morning, for you to say something worth hearing."
+     ],
+     "choices": [
+      {
+       "label": "Show her the signature from the 16th",
+       "nextBeat": "d10_b3a",
+       "proofDelta": 1,
+       "attentionDelta": 2,
+       "requiresEvidence": "c_manifest_16"
+      },
+      {
+       "label": "Tell her Key 12 was used on the 19th",
+       "nextBeat": "d10_b3b",
+       "proofDelta": 4,
+       "attentionDelta": -2,
+       "requiresEvidence": "c_key12"
+      },
+      {
+       "label": "Tell her about the woman in Ward 3",
+       "nextBeat": "d10_b3c",
+       "proofDelta": 2,
+       "attentionDelta": -2
+      }
+     ]
+    },
+    {
+     "id": "d10_b3a",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 05:00",
+     "text": [
+      "She looks at her own handwriting for a long moment, the way you might look at an old photograph of yourself.",
+      "Then she pulls off the headscarf, and you know the face. You have seen it, or one very like it, asleep in a hospital bed."
+     ],
+     "nextBeat": "d10_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b3b",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 05:00",
+     "text": [
+      "‘The nineteenth,’ she says, her voice hoarse from weeks of disuse. ‘And the twenty-second. The concentrations had doubled.’",
+      "She pulls off the headscarf, and you know the face. You have seen it before, in a hospital bed, and it wasn’t hers."
+     ],
+     "nextBeat": "d10_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b3c",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 05:00",
+     "text": [
+      "At ‘Ward 3’ her composure cracks, a hairline in concrete. ‘Is she eating?’ she asks. ‘Tell me she’s eating.’",
+      "Her first words to you. She pulls off the headscarf, and you know the face."
+     ],
+     "nextBeat": "d10_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b4",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 05:10",
+     "text": [
+      "‘My name is Livia Marrone,’ she says. ‘I did not resign, and I did not run.’",
+      "‘The woman in Ward 3 is my sister Nina. They are keeping her there under my name, so that my report is the raving of a madwoman.’"
+     ],
+     "addClue": {
+      "id": "c_swap",
+      "title": "Two sisters, one name",
+      "day": 10,
+      "description": "The woman at the seawall is Dr Livia Marrone. The Ward 3 patient is her half-sister Nina Sarto, held under Livia’s name."
+     },
+     "nextBeat": "d10_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b5",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 05:25",
+     "text": [
+      "‘They came on the night of the 13th. Nina was asleep in my bed; I was out here sampling. When I got home she was gone, and I was officially mad.’",
+      "‘If I surface, I’m an escaped patient. And Nina pays for it.’"
+     ],
+     "nextBeat": "d10_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d10_b6",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 06:30",
+     "text": [
+      "She takes you to the North Basin slip, where the old ferry pilot, Tomas Rhee, lets her sleep in the ticket office.",
+      "He pours coffee from a dented flask and says nothing, kindly."
+     ],
+     "addPerson": {
+      "id": "p_tomas",
+      "name": "Tomas Rhee",
+      "role": "Pilot, North Basin ferry",
+      "day": 10,
+      "description": "Old, unhurried, few words. Has been sheltering Dr Marrone in his ticket office."
+     },
+     "choices": [
+      {
+       "label": "Ask for her copy of the withdrawn report",
+       "nextBeat": "d10_b7b",
+       "proofDelta": 8,
+       "attentionDelta": 5,
+       "addClue": {
+        "id": "c_report_copy",
+        "title": "Livia’s carbon of HM-71/4",
+        "day": 10,
+        "description": "Livia’s own carbon of the withdrawn report: Valve 7 solvent readings, dates, and a covering warning to Vallis dated 2 September."
+       }
+      },
+      {
+       "label": "Promise you’ll get Nina out first",
+       "nextBeat": "d10_b7a",
+       "proofDelta": 2,
+       "attentionDelta": -1,
+       "setFlags": {
+        "promised_nina": true
+       }
+      },
+      {
+       "label": "Tell her she should go to the police",
+       "nextBeat": "d10_b7c",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      }
+     ]
+    },
+    {
+     "id": "d10_b7a",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 06:40",
+     "text": [
+      "Livia looks at you as if testing the strength of a pipe under pressure. ‘Promises are cheap in this city,’ she says. ‘Everybody makes them. Keep that one.’",
+      "Tomas nods once, like a witness to a contract."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d10_b7b",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 06:40",
+     "text": [
+      "She lifts a floorboard by the stove. A water-stained carbon: every reading since June, and a covering letter to Vallis dated 2 September.",
+      "‘He read it,’ she says. ‘He wrote back, thanking me for my diligence. Eleven days later, they came.’"
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d10_b7c",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 06:40",
+     "text": [
+      "‘Which police?’ Livia says, almost amused. ‘The harbour inspector is Vallis’s cousin. The chief sits on the bond committee.’",
+      "Tomas snorts into his flask. ‘Try again, reporter,’ he says. It’s the most he has said all morning."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 11,
+   "title": "Public Hearing",
+   "tag": "VCPW & Civic Interiors",
+   "endNote": "The Annex register was altered to bury Nina’s name. VCPW is selling the bond on a certificate of clean water.",
+   "beats": [
+    {
+     "id": "d11_b1",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:00",
+     "text": [
+      "You need the forgery on paper. The Annex smells of dust and radiator paint, and the clock above the counter is eleven minutes slow.",
+      "Marta Ilic looks up as you come in, and goes slightly pale."
+     ],
+     "choices": [
+      {
+       "label": "Remind her someone asked her to forget",
+       "nextBeat": "d11_b2a",
+       "proofDelta": 1,
+       "attentionDelta": -1,
+       "requiresFlag": "marta_trust"
+      },
+      {
+       "label": "Ask for Nina Sarto’s civil file",
+       "nextBeat": "d11_b2b",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      }
+     ]
+    },
+    {
+     "id": "d11_b2a",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:05",
+     "text": [
+      "‘I haven’t forgotten anything,’ Marta says quietly. ‘That was rather the problem.’",
+      "She lifts the counter flap and leads you to the back stacks without being asked. ‘I’ve been waiting weeks for someone to ask the right question.’"
+     ],
+     "nextBeat": "d11_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b2b",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:05",
+     "text": [
+      "Marta brings it with a glance at the door and sets it down as if it might be hot. ‘You didn’t get this from me.’",
+      "Then, lower, not quite looking at you: ‘Look at the clerk’s stamp.’"
+     ],
+     "nextBeat": "d11_b3",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b3",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:30",
+     "text": [
+      "Nina Sarto’s file is stamped EMIGRATED, 15 September. Clerk: M. Ilic.",
+      "‘I was on leave that week, at my mother’s,’ Marta says. ‘My stamp was locked in my drawer. Someone with a key used it, and filed it, and never said.’"
+     ],
+     "addClue": {
+      "id": "c_emigrated_stamp",
+      "title": "‘Emigrated’",
+      "day": 11,
+      "description": "Nina Sarto’s civil file stamped ‘emigrated, 15 Sept’ with Marta’s clerk stamp, used while Marta was on leave."
+     },
+     "nextBeat": "d11_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b4",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:45",
+     "text": [
+      "In the Port Health admissions register, the 14 September entry has been scraped thin and rewritten as MARRONE, L.",
+      "Under the lamp, at an angle, the ghost of the first name still shows through the fibres: SARTO, N."
+     ],
+     "addClue": {
+      "id": "c_register_erasure",
+      "title": "The scraped register",
+      "day": 11,
+      "description": "Port Health register, 14 Sept: entry scraped and rewritten as ‘Marrone, L.’. The original is faintly visible: ‘Sarto, N.’"
+     },
+     "choices": [
+      {
+       "label": "Ask Marta for a certified copy",
+       "nextBeat": "d11_b5b",
+       "proofDelta": 8,
+       "attentionDelta": -2,
+       "setFlags": {
+        "certified_copy": true
+       },
+       "requiresFlag": "marta_trust"
+      },
+      {
+       "label": "Photograph the register page",
+       "nextBeat": "d11_b5a",
+       "proofDelta": 4,
+       "attentionDelta": 8
+      }
+     ]
+    },
+    {
+     "id": "d11_b5a",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:50",
+     "text": [
+      "Your flash pops like a cheap firework in the quiet stacks. Somewhere beyond the shelves, a chair scrapes and stops.",
+      "Marta winces, slides the register back onto its shelf and straightens the spines on either side, so the gap doesn’t show."
+     ],
+     "nextBeat": "d11_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b5b",
+     "sceneId": "loc_archive",
+     "imageSrc": null,
+     "location": "Municipal Records Annex · 09:50",
+     "text": [
+      "Marta types it out on the Annex machine, stamps it with a spare stamp from her coat pocket, and signs her full name.",
+      "‘Certified true copy,’ she says, handing it over. ‘There. Now I’ve done something too.’"
+     ],
+     "nextBeat": "d11_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b6",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 19:00",
+     "text": [
+      "That evening VCPW holds a public hearing on the bond in its own lobby. Folding chairs, a microphone, Alderman Hugo Brask at a trestle table.",
+      "Vallis stands beside him, radiant, shaking every hand that comes within reach."
+     ],
+     "addPerson": {
+      "id": "p_brask",
+      "name": "Hugo Brask",
+      "role": "Alderman, Water Bond committee chair",
+      "day": 11,
+      "description": "Popular, loud, invested in the bond’s success. Chairs the public hearing."
+     },
+     "nextBeat": "d11_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d11_b7",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 19:40",
+     "text": [
+      "Vallis tells the room the water was certified safe by ‘our former hydrologist, before her sad illness’.",
+      "The room murmurs sympathy. Brask asks for questions."
+     ],
+     "choices": [
+      {
+       "label": "Stand up and ask about Valve 7",
+       "nextBeat": "d11_b8a",
+       "proofDelta": 8,
+       "attentionDelta": 14
+      },
+      {
+       "label": "Ask that the certificate be tabled",
+       "nextBeat": "d11_b8b",
+       "proofDelta": 7,
+       "attentionDelta": 6,
+       "minProof": 44
+      },
+      {
+       "label": "Stay seated and take him down verbatim",
+       "nextBeat": "d11_b8c",
+       "proofDelta": 4,
+       "attentionDelta": 1,
+       "addClue": {
+        "id": "c_hearing_quote",
+        "title": "On the record",
+        "day": 11,
+        "description": "At the hearing, Vallis claimed Dr Marrone certified the water safe ‘before her sad illness’. Taken down verbatim."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d11_b8a",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 19:45",
+     "text": [
+      "You say Valve 7, solvent, forty times the limit. The murmur turns, the way weather turns at sea.",
+      "Someone shouts that you’re scaring pensioners to sell papers. Brask calls it the cheapest kind of journalism, and the room applauds him, standing."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d11_b8b",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 19:45",
+     "text": [
+      "Cornered by his own procedure, Brask agrees: the hydrologist’s certificate will be tabled at the next session, for inspection.",
+      "Vallis’s smile holds, but his eyes find you in the third row and stay there until the meeting closes."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d11_b8c",
+     "sceneId": "loc_lobby",
+     "imageSrc": null,
+     "location": "VCPW Main Lobby · 19:45",
+     "text": [
+      "You take it down in shorthand, timed to the minute, with the names of the people sitting either side of you.",
+      "The Deputy Director, in public, claiming a hydrologist certified water she had reported as poisoned. Lies keep best verbatim."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 12,
+   "title": "Hold Indefinitely",
+   "tag": "City & Night",
+   "endNote": "Fenn is holding the story on Vallis’s instruction. Vallis wants to see you on the top floor.",
+   "beats": [
+    {
+     "id": "d12_b1",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 09:00",
+     "text": [
+      "You type the story in one sitting, the radiator ticking, nobody speaking to you: the intake, the drums, Ward 3, the register. Eleven hundred words.",
+      "At noon you put it on Fenn’s desk, squared at the corners."
+     ],
+     "nextBeat": "d12_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b2",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 16:30",
+     "text": [
+      "At half past four Fenn calls you in. Your pages lie face down.",
+      "‘Libellous. Unsourced. Hysterical. And it’s hold, not kill. I’m protecting you.’"
+     ],
+     "choices": [
+      {
+       "label": "Ask what was in Vallis’s envelope",
+       "nextBeat": "d12_b3a",
+       "proofDelta": 7,
+       "attentionDelta": 4,
+       "requiresFlag": "saw_envelope"
+      },
+      {
+       "label": "Ask how he knew about a breakdown",
+       "nextBeat": "d12_b3b",
+       "proofDelta": 7,
+       "attentionDelta": 4,
+       "requiresEvidence": "c_fenn_breakdown"
+      },
+      {
+       "label": "Nod, and take your pages back",
+       "nextBeat": "d12_b3c",
+       "proofDelta": 0,
+       "attentionDelta": -3
+      }
+     ]
+    },
+    {
+     "id": "d12_b3a",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 16:35",
+     "text": [
+      "Fenn goes grey, then red, then very still. ‘Get out,’ he says softly, ‘before I remember I’m your editor.’",
+      "Through the glass, as you cross the newsroom, you watch him lift the telephone and dial without looking at the numbers."
+     ],
+     "nextBeat": "d12_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b3b",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 16:35",
+     "text": [
+      "‘Everyone knew,’ Fenn says. Nobody knew. He sees you see it, and something in him sags.",
+      "‘Go home,’ he says, almost gently, as if to a nephew. Then he reaches for the telephone."
+     ],
+     "nextBeat": "d12_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b3c",
+     "sceneId": "loc_newsroom",
+     "imageSrc": null,
+     "location": "The Municipal Ledger Office · 16:35",
+     "text": [
+      "Fenn smiles, relieved, and becomes your friend again. ‘Good. Sleep on it. Nobody ever lost a job by sleeping on it.’",
+      "As you gather your pages, his hand settles on the telephone and waits for you to leave."
+     ],
+     "nextBeat": "d12_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b4",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:10",
+     "text": [
+      "At the Printworks, the floor is quiet between runs. Ada Pell is waiting for you by the stone, a slip of paper in her inky fingers.",
+      "‘This came down with tonight’s forme,’ she says. ‘I thought it had your name on it, in a manner of speaking.’"
+     ],
+     "nextBeat": "d12_b5",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b5",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:15",
+     "text": [
+      "A hold slip in Fenn’s hand: ‘Marrone material: HOLD indefinitely. Per E.V.’",
+      "Clipped behind it, an order: the Ledger will print the bond prospectus. Forty thousand copies."
+     ],
+     "addClue": {
+      "id": "c_hold_slip",
+      "title": "The hold slip",
+      "day": 12,
+      "description": "Fenn’s hold slip: ‘Marrone material: HOLD indefinitely. Per E.V.’ Attached: the Ledger’s order to print the bond prospectus."
+     },
+     "choices": [
+      {
+       "label": "Ask Ada if she would run it anyway",
+       "nextBeat": "d12_b6a",
+       "proofDelta": 3,
+       "attentionDelta": 2,
+       "setFlags": {
+        "ada_ready": true
+       },
+       "requiresFlag": "ada_trust"
+      },
+      {
+       "label": "Ask Ada for a photostat of the slip",
+       "nextBeat": "d12_b6b",
+       "proofDelta": 7,
+       "attentionDelta": 1
+      },
+      {
+       "label": "Hand it back and keep quiet for now",
+       "nextBeat": "d12_b6c",
+       "proofDelta": 0,
+       "attentionDelta": -5
+      }
+     ]
+    },
+    {
+     "id": "d12_b6a",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:20",
+     "text": [
+      "Ada looks at the press for a long time, as if consulting it. ‘The forme runs what’s locked in it,’ she says.",
+      "‘Bring me finished copy and a good reason. Thursday night, after the bond edition. I’ll keep the stone clear.’"
+     ],
+     "nextBeat": "d12_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b6b",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:20",
+     "text": [
+      "Ada feeds the slip through the office photostat. The machine groans and smells of hot chemicals.",
+      "‘I never saw you,’ she says, handing you the warm copy. ‘And I never saw him either. Mind how you go on the stairs.’"
+     ],
+     "nextBeat": "d12_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b6c",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:20",
+     "text": [
+      "You fold the slip back into her hand. Ada nods slowly and pins it back where it came from.",
+      "‘Suit yourself,’ she says. ‘Presses don’t wait, though. Nor do bonds.’"
+     ],
+     "nextBeat": "d12_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d12_b7",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 00:40",
+     "text": [
+      "Six flights up, under your door, a cream envelope with the VCPW crest, thick as a wedding invitation.",
+      "The Deputy Director requests the pleasure of your company tomorrow at eleven, in the Executive Viewing Room. Coffee will be served."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 13,
+   "title": "The Viewing Room",
+   "tag": "VCPW & Civic Interiors",
+   "endNote": "Vallis has made his offer. The bond sale opens the morning after tomorrow night.",
+   "beats": [
+    {
+     "id": "d13_b1",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 11:00",
+     "text": [
+      "The Executive Viewing Room looks down on the whole harbour through tinted glass: the intake, the drydock, the outfall, tiny as a model.",
+      "Vallis pours the coffee himself. Fenn is already there, studying the carpet."
+     ],
+     "nextBeat": "d13_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b2",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 11:10",
+     "text": [
+      "‘The bond sells,’ Vallis says pleasantly. ‘The intake is quietly repaired. The patient goes to a lovely private clinic.’",
+      "‘And you join us. Communications. Triple your salary.’"
+     ],
+     "choices": [
+      {
+       "label": "Ask him to put it in writing",
+       "nextBeat": "d13_b3a",
+       "proofDelta": 9,
+       "attentionDelta": 5,
+       "addClue": {
+        "id": "c_offer_letter",
+        "title": "The offer letter",
+        "day": 13,
+        "description": "Signed letter from Vallis offering you a VCPW post, ‘effective upon successful issue of the Water Bond’."
+       }
+      },
+      {
+       "label": "Tell him the register shows Nina’s name",
+       "nextBeat": "d13_b3c",
+       "proofDelta": 8,
+       "attentionDelta": 14,
+       "requiresEvidence": "c_register_erasure"
+      },
+      {
+       "label": "Say you’ll think about it",
+       "nextBeat": "d13_b3b",
+       "proofDelta": 1,
+       "attentionDelta": -3
+      }
+     ]
+    },
+    {
+     "id": "d13_b3a",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 11:15",
+     "text": [
+      "Vallis laughs, delighted. ‘A careful one. Corrado said you were.’ He slides a signed letter across: effective upon successful issue of the bond.",
+      "Fenn closes his eyes, as if he has just watched someone sign his own name."
+     ],
+     "nextBeat": "d13_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b3b",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 11:15",
+     "text": [
+      "‘Of course.’ Vallis stands, buttoning his jacket. ‘Tomorrow night, then. My door is open. The sale opens at nine the morning after.’",
+      "At the window he adds, ‘After that, nobody will care about drums.’"
+     ],
+     "nextBeat": "d13_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b3c",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 11:15",
+     "text": [
+      "The room cools by a degree. Fenn makes a small sound in his throat. Vallis only nods, as if you had mentioned the weather.",
+      "‘Then you understand,’ he says, ‘that the patient’s welfare depends entirely on your good sense.’"
+     ],
+     "nextBeat": "d13_b4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b4",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 21:30",
+     "text": [
+      "That night you go to the dispensary by the laundry door.",
+      "Nina has to be out before Vallis’s lovely private clinic swallows her for good."
+     ],
+     "choices": [
+      {
+       "label": "Ask Pia to wheel Nina out with the linen",
+       "nextBeat": "d13_b5a",
+       "proofDelta": 1,
+       "attentionDelta": -2,
+       "setFlags": {
+        "witness_safe": true
+       },
+       "requiresFlag": "pia_trust"
+      },
+      {
+       "label": "Put the scraped register in front of Hoek",
+       "nextBeat": "d13_b5b",
+       "proofDelta": 7,
+       "attentionDelta": 10,
+       "setFlags": {
+        "witness_safe": true
+       },
+       "minProof": 40
+      },
+      {
+       "label": "Watch from the yard and wait",
+       "nextBeat": "d13_b5c",
+       "proofDelta": 0,
+       "attentionDelta": -6
+      }
+     ]
+    },
+    {
+     "id": "d13_b5a",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 22:00",
+     "text": [
+      "Pia doesn’t hesitate. ‘I’ve been waiting for you to ask,’ she says. At the shift change she wheels a laundry trolley past the dozing porter.",
+      "Under the sheets, Nina Sarto holds her breath, and your hand."
+     ],
+     "nextBeat": "d13_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b5b",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 22:00",
+     "text": [
+      "Hoek reads the ghost of Nina’s name under his own lamp and takes off his spectacles. ‘I was told she was a danger to herself. I was told a great many things.’",
+      "He signs the discharge without looking up."
+     ],
+     "nextBeat": "d13_b6",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b5c",
+     "sceneId": "loc_clinic",
+     "imageSrc": null,
+     "location": "Port Health Dispensary · 23:30",
+     "text": [
+      "You wait two hours in the yard among the bins, telling yourself you’re waiting for the right moment. Ward 3’s light never goes out.",
+      "A VCPW car pulls up, and two orderlies walk in carrying a folded stretcher."
+     ],
+     "nextBeat": "d13_b7",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d13_b6",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 23:50",
+     "text": [
+      "At North Basin, Livia is waiting on the slip. When she sees Nina she makes a sound you will remember for the rest of your life.",
+      "Tomas leaves the cabin lights off and the engine warm."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d13_b7",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 23:50",
+     "text": [
+      "At North Basin you tell Livia. She stands very still, as she did that first morning on the wall.",
+      "‘Then I speak,’ she says, ‘in my own name, and let them call me mad.’ Tomas keeps the engine warm anyway."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  },
+  {
+   "dayNumber": 14,
+   "title": "Breakwater",
+   "tag": "City & Night",
+   "endNote": "The night is over. The bond sale opens at nine.",
+   "beats": [
+    {
+     "id": "d14_b1",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 18:00",
+     "text": [
+      "Your room on the sixth floor, last light on the harbour. Spread across the bed: the notebook, the carbons, the photographs, the copy.",
+      "The bond sale opens at nine tomorrow morning. After that, as Vallis said, nobody will care about drums."
+     ],
+     "nextBeat": "d14_b2",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d14_b2",
+     "sceneId": "loc_apartment",
+     "imageSrc": null,
+     "location": "Sixth-Floor Walk-Up · 18:10",
+     "text": [
+      "Ada said the press is free after the bond edition. Tomas said the tide turns at midnight.",
+      "Vallis said his door is always open."
+     ],
+     "choices": [
+      {
+       "label": "Go to the Printworks",
+       "nextBeat": "d14_p1",
+       "proofDelta": 0,
+       "attentionDelta": 3
+      },
+      {
+       "label": "Go down to the North Basin slip",
+       "nextBeat": "d14_f1",
+       "proofDelta": 2,
+       "attentionDelta": 1
+      },
+      {
+       "label": "Go up to Vallis’s office",
+       "nextBeat": "d14_v1",
+       "proofDelta": 0,
+       "attentionDelta": 1
+      }
+     ]
+    },
+    {
+     "id": "d14_p1",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:30",
+     "text": [
+      "The Printworks idles between editions. The last bundles of the bond prospectus stand by the door.",
+      "Ada has cleared the stone and is waiting, sleeves rolled."
+     ],
+     "choices": [
+      {
+       "label": "Lock up the full story, in Livia’s name",
+       "nextBeat": "d14_p2",
+       "proofDelta": 10,
+       "attentionDelta": 3,
+       "setFlags": {
+        "path_full": true,
+        "path_press": true
+       },
+       "requiresFlag": "witness_safe"
+      },
+      {
+       "label": "Run everything you can prove on paper",
+       "nextBeat": "d14_p3",
+       "proofDelta": 8,
+       "attentionDelta": 13,
+       "setFlags": {
+        "path_press": true
+       }
+      },
+      {
+       "label": "Tell Ada to stand the press down",
+       "nextBeat": "d14_p5",
+       "proofDelta": 0,
+       "attentionDelta": -5
+      }
+     ]
+    },
+    {
+     "id": "d14_p2",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:50",
+     "text": [
+      "Livia dictates her statement over Tomas’s ship radio, patched through to the Printworks telephone. Her name, her title, her sister’s name, every reading.",
+      "Ada reads each line back to her before she sets it."
+     ],
+     "choices": [
+      {
+       "label": "Let Ada set it the way she planned",
+       "nextBeat": "d14_p4",
+       "proofDelta": 6,
+       "attentionDelta": 0,
+       "requiresFlag": "ada_ready"
+      },
+      {
+       "label": "Write the headline yourself",
+       "nextBeat": "d14_p4",
+       "proofDelta": 1,
+       "attentionDelta": 0
+      }
+     ]
+    },
+    {
+     "id": "d14_p3",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 23:50",
+     "text": [
+      "No witness tonight, only paper: the drums, the manifests, the register, the hold slip.",
+      "You write it tight and dry, the way the Ledger writes tenders, every claim pinned to a document. Ada sets it without comment, which from Ada is praise."
+     ],
+     "nextBeat": "d14_p4",
+     "isEndOfDay": false
+    },
+    {
+     "id": "d14_p4",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 02:40",
+     "text": [
+      "At 02:40 the press roars up to speed and the whole floor trembles.",
+      "Your edition goes out into the dark beside the bond prospectus it contradicts, forty thousand copies, still warm. Ada lights a cigarette and doesn’t smoke it."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d14_p5",
+     "sceneId": "loc_pressroom",
+     "imageSrc": null,
+     "location": "Printworks Floor (Night) · 00:10",
+     "text": [
+      "Ada lets the press wind down to silence. ‘Your call,’ she says, not unkindly.",
+      "You walk home through the empty streets with the story folded in your coat like a letter you never sent, past the posters, one every fifty metres."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d14_f1",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "North Basin Ferry Slip · 23:40",
+     "text": [
+      "North Basin, black water, the ferry’s engine ticking over. Tomas has the lines singled up.",
+      "Livia waits on the slip with a canvas bag of samples."
+     ],
+     "choices": [
+      {
+       "label": "Bring Livia to the Printworks instead",
+       "nextBeat": "d14_p2",
+       "proofDelta": 10,
+       "attentionDelta": 4,
+       "setFlags": {
+        "path_full": true,
+        "path_press": true
+       },
+       "requiresFlag": "witness_safe"
+      },
+      {
+       "label": "Cross with them to the regional board",
+       "nextBeat": "d14_f2",
+       "proofDelta": 3,
+       "attentionDelta": 2,
+       "setFlags": {
+        "path_ferry": true
+       }
+      },
+      {
+       "label": "Wave them off and walk home",
+       "nextBeat": "d14_f3",
+       "proofDelta": 0,
+       "attentionDelta": 0
+      }
+     ]
+    },
+    {
+     "id": "d14_f2",
+     "sceneId": "loc_ferry_pier",
+     "imageSrc": null,
+     "location": "Castelmar Quay · 05:30",
+     "text": [
+      "The crossing takes all night. At dawn in Castelmar, the Regional Water Board’s duty officer reads Livia’s report, then the lab sheets, then your notes, in silence.",
+      "Then he reaches for his telephone."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d14_f3",
+     "sceneId": "loc_seawall",
+     "imageSrc": null,
+     "location": "East Seawall · 00:30",
+     "text": [
+      "The ferry’s lights shrink into the fog until there is only the sound of the engine, then not even that.",
+      "You walk home along the seawall, past the outfall, still dripping its faint rainbow onto the stones."
+     ],
+     "isEndOfDay": true
+    },
+    {
+     "id": "d14_v1",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 22:00",
+     "text": [
+      "The Viewing Room at night: harbour lights spread below like a circuit board.",
+      "Vallis has the letter on the desk, a pen uncapped beside it. Fenn is not here. ‘Shall we?’ Vallis says."
+     ],
+     "choices": [
+      {
+       "label": "Walk out and go to the Printworks",
+       "nextBeat": "d14_p1",
+       "proofDelta": 3,
+       "attentionDelta": 6
+      },
+      {
+       "label": "Sign, if Nina is left alone",
+       "nextBeat": "d14_v2",
+       "proofDelta": 0,
+       "attentionDelta": -6,
+       "setFlags": {
+        "path_deal": true
+       }
+      }
+     ]
+    },
+    {
+     "id": "d14_v2",
+     "sceneId": "loc_boardroom",
+     "imageSrc": null,
+     "location": "Executive Viewing Room · 22:20",
+     "text": [
+      "You sign. Vallis blots it, pleased. ‘There. Was that so hard?’",
+      "Far below, the North Basin ferry slides out of the slip with its lights off. You don’t know who is on it, and you realise you never will."
+     ],
+     "isEndOfDay": true
+    }
+   ]
+  }
+ ],
+ "endings": [
+  {
+   "id": "end_breakwater",
+   "title": "Breakwater",
+   "minProof": 61,
+   "maxAttention": 64,
+   "requiresFlag": "path_full",
+   "summary": "The Ledger’s night edition reaches the kiosks an hour before the bond sale opens, with Livia Marrone’s statement under her own name and Nina beside her in the photograph. By ten the sale is suspended. By Monday Vallis has resigned for personal reasons and Fenn has taken early retirement. Valve 7 is welded shut while the city drinks bottled water and argues about whose fault it was. Your byline is small and spelled wrong. You frame it anyway. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  },
+  {
+   "id": "end_night_edition",
+   "title": "The Night Edition",
+   "minProof": 65,
+   "maxAttention": 75,
+   "requiresFlag": "path_press",
+   "summary": "Your story runs beside the prospectus it contradicts. The sale is postponed ‘for technical reasons’, and a regional inquiry opens, slowly, as inquiries do. VCPW calls the Ledger reckless; a new acting editor prints a correction to nothing in particular. Within a week the Ward 3 bed is empty, and the sisters are seen together on the North Basin ferry. You go back to tenders, but now the engineers return your calls. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  },
+  {
+   "id": "end_scaremonger",
+   "title": "Scaremonger",
+   "requiresFlag": "path_press",
+   "summary": "The story runs, and the city turns on it. Too much noise and too little paper: VCPW’s lawyers pick at every loose line, Brask calls you a scaremonger on the radio, and the Ledger lets you go before lunch. A stone comes through your sixth-floor window. But the regional lab reads the paper too. Three months later Valve 7 is quietly replaced and the bond reissued at a worse rate. Nobody thanks you. In Port Varenna, being right is its own punishment. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  },
+  {
+   "id": "end_far_shore",
+   "title": "The Far Shore",
+   "minProof": 49,
+   "requiresFlag": "path_ferry",
+   "summary": "The Regional Water Board, which owes Port Varenna nothing, opens an inquiry by noon and suspends the bond sale by telephone. Livia stays across the bay and testifies in her own name; within the month Ward 3 is empty and the sisters are together again. The Ledger never prints a word of it. The regional papers do, without your byline. You keep the hold slip in a drawer, in case anyone ever asks. Eventually, someone does. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  },
+  {
+   "id": "end_terms",
+   "title": "Terms of Employment",
+   "requiresFlag": "path_deal",
+   "summary": "The bond sells out by eleven. Your new office looks down on the intake, with carpet thick enough to lose a pencil in. Vallis keeps his word about Nina, as far as anyone can tell, and the Ward 3 file is quietly closed. Valve 7 is repaired over the winter, at night. Livia sends you one postcard from Castelmar, blank except for a chalked V7. You keep it face down. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  },
+  {
+   "id": "end_quarterly",
+   "title": "Quarterly Figures",
+   "summary": "The bond sells out by eleven, certified clean. Next quarter you transcribe the intake figures, neat and green-inked, without comment. Sometimes at dawn you walk the East Seawall and watch the outfall, but nobody stands beside it any more. What you knew stays in a notebook in a biscuit tin, which is where most of Port Varenna’s truths end up. Breakwater was a blind mashup of two public-domain works: Henrik Ibsen’s An Enemy of the People (1882) and Wilkie Collins’s The Woman in White (1859)."
+  }
+ ]
+}
